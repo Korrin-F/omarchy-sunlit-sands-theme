@@ -108,7 +108,8 @@ Omarchy themes Neovim by itself, but the file icons in its explorer and pickers 
 cat > ~/.config/nvim/lua/plugins/omarchy-icons.lua <<'EOF'
 return {
   {
-    "bjarneo/aether.nvim",
+    "aether",
+    optional = true,
     opts = {
       on_highlights = function(hl, c)
         hl.MiniIconsRed = { fg = c.red }
