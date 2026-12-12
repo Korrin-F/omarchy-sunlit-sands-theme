@@ -1,7 +1,7 @@
 [Icon Theme]
 Name=Sunlit-Sands
-Comment=Mesa folders for the Sunlit Sands Omarchy theme; everything else inherits from Yaru-sage
-Inherits=Yaru-sage,Yaru,Humanity,hicolor
+Comment=Mesa folders for the Sunlit Sands Omarchy theme; everything else inherits from Yaru-sage, then Adwaita
+Inherits=Yaru-sage,Yaru,Humanity,Adwaita,hicolor
 Directories=16x16/places,16x16/status,16x16@2x/places,16x16@2x/status,24x24/places,24x24/status,24x24@2x/places,24x24@2x/status,32x32/places,32x32/status,32x32@2x/places,32x32@2x/status,48x48/places,48x48/status,48x48@2x/places,48x48@2x/status,256x256/places,256x256/status,256x256@2x/places,256x256@2x/status
 
 [16x16/places]
